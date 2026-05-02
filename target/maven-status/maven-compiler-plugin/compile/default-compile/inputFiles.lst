@@ -1,0 +1,16 @@
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/controller/HomeController.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/config/DataSeeder.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/service/StudentService.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/repository/CourseRepository.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/exception/CourseNotFoundException.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/dto/StudentCourseDTO.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/controller/StudentController.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/entity/Student.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/service/CourseService.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/exception/DuplicateEmailException.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/repository/StudentRepository.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/entity/Course.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/controller/CourseController.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/exception/DuplicateCourseCodeException.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/exception/StudentNotFoundException.java
+/Users/tanishkothari/Desktop/fprojects/student-course-app/src/main/java/com/sst/studentcourse/StudentCourseApplication.java
