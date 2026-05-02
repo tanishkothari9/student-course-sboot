@@ -120,7 +120,6 @@ class StudentServiceTest {
     void updateStudent_ShouldUpdateFields() {
         Student updated = new Student("Aarav S.", "aarav@sst.edu", "ECE", 2);
         when(studentRepository.findById(1L)).thenReturn(Optional.of(sampleStudent));
-        when(studentRepository.findByEmail("aarav@sst.edu")).thenReturn(Optional.empty());
         when(studentRepository.save(any(Student.class))).thenAnswer(i -> i.getArgument(0));
 
         Student result = studentService.updateStudent(1L, updated);
